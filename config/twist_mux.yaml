@@ -1,0 +1,11 @@
+twist_mux:
+  ros__parameters:
+    topics:
+      keyboard:
+        topic   : cmd_vel        # Default topic for keyboard teleop
+        timeout : 0.5
+        priority: 100            # HIGHER priority (Manual control always wins)
+      navigation:
+        topic   : cmd_vel_nav    # Nav2 will be configured to publish here later
+        timeout : 0.5
+        priority: 10             # LOWER priority
